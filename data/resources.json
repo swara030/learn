@@ -1,0 +1,122 @@
+{
+  "Data Analyst": {
+    "free_resources": [
+      {"title":"Google Data Analytics Certificate (Coursera — Audit Free)","url":"https://www.coursera.org/professional-certificates/google-data-analytics","type":"Course","level":"Beginner"},
+      {"title":"SQL for Data Science — UC Davis (Coursera — Audit Free)","url":"https://www.coursera.org/learn/sql-for-data-science","type":"Course","level":"Beginner"},
+      {"title":"Kaggle — Intro to SQL","url":"https://www.kaggle.com/learn/intro-to-sql","type":"Interactive Tutorial","level":"Beginner"},
+      {"title":"Kaggle — Data Visualization","url":"https://www.kaggle.com/learn/data-visualization","type":"Interactive Tutorial","level":"Beginner"},
+      {"title":"StatQuest with Josh Starmer (YouTube)","url":"https://www.youtube.com/@statquest","type":"Video Series","level":"Beginner–Intermediate"}
+    ],
+    "tools": ["Microsoft Excel / Google Sheets","Python (pandas, matplotlib, seaborn)","SQL (PostgreSQL / MySQL)","Power BI (free desktop version)","Tableau Public (free)","Jupyter Notebook"]
+  },
+  "Data Scientist": {
+    "free_resources": [
+      {"title":"Kaggle — Intro to Machine Learning","url":"https://www.kaggle.com/learn/intro-to-machine-learning","type":"Interactive Tutorial","level":"Beginner"},
+      {"title":"StatQuest with Josh Starmer (YouTube)","url":"https://www.youtube.com/@statquest","type":"Video Series","level":"Beginner"},
+      {"title":"fast.ai — Practical Deep Learning for Coders","url":"https://www.fast.ai","type":"Course","level":"Intermediate"},
+      {"title":"Towards Data Science (Medium)","url":"https://towardsdatascience.com","type":"Articles","level":"Beginner–Intermediate"},
+      {"title":"Kaggle — Feature Engineering","url":"https://www.kaggle.com/learn/feature-engineering","type":"Interactive Tutorial","level":"Intermediate"}
+    ],
+    "tools": ["Python (NumPy, pandas, scikit-learn, matplotlib)","Jupyter Notebook / Google Colab","MLflow (experiment tracking)","Kaggle (datasets & competitions)","VS Code","Git & GitHub"]
+  },
+  "AI/ML Engineer": {
+    "free_resources": [
+      {"title":"Machine Learning Specialization — Andrew Ng (Coursera — Audit Free)","url":"https://www.coursera.org/specializations/machine-learning-introduction","type":"Course","level":"Beginner–Intermediate"},
+      {"title":"Kaggle — Intro to Machine Learning","url":"https://www.kaggle.com/learn/intro-to-machine-learning","type":"Interactive Tutorial","level":"Beginner"},
+      {"title":"fast.ai — Practical Deep Learning for Coders","url":"https://www.fast.ai","type":"Course","level":"Intermediate"},
+      {"title":"3Blue1Brown — Neural Networks (YouTube)","url":"https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi","type":"Video Series","level":"Beginner"},
+      {"title":"Google Machine Learning Crash Course","url":"https://developers.google.com/machine-learning/crash-course","type":"Course","level":"Beginner"}
+    ],
+    "tools": ["Python (NumPy, pandas, scikit-learn)","Jupyter Notebook / Google Colab","TensorFlow / Keras","PyTorch","Hugging Face Transformers","Kaggle"]
+  },
+  "Business Analyst": {
+    "free_resources": [
+      {"title":"Business Analysis Fundamentals — Udemy (free coupon often available)","url":"https://www.udemy.com/course/business-analysis-ba/","type":"Course","level":"Beginner"},
+      {"title":"IIBA — Introduction to Business Analysis","url":"https://www.iiba.org/career-resources/","type":"Guide","level":"Beginner"},
+      {"title":"Lucidchart — Process Flow & Use Case Tutorials","url":"https://www.lucidchart.com/pages/tutorials","type":"Tutorial","level":"Beginner"},
+      {"title":"Kaggle — Intro to SQL (for BA data tasks)","url":"https://www.kaggle.com/learn/intro-to-sql","type":"Interactive Tutorial","level":"Beginner"},
+      {"title":"Simplilearn — Business Analyst Free Course","url":"https://www.simplilearn.com/free-business-analyst-course-skillup","type":"Course","level":"Beginner"}
+    ],
+    "tools": ["Microsoft Excel / Google Sheets","Lucidchart or draw.io (free)","JIRA (free tier)","Confluence (free tier)","SQL (basic queries)","PowerPoint / Google Slides"]
+  },
+  "Frontend Developer": {
+    "free_resources": [
+      {"title":"The Odin Project — Full Stack Path","url":"https://www.theodinproject.com","type":"Curriculum","level":"Beginner"},
+      {"title":"freeCodeCamp — Responsive Web Design","url":"https://www.freecodecamp.org/learn/2022/responsive-web-design","type":"Interactive Course","level":"Beginner"},
+      {"title":"MDN Web Docs — HTML, CSS, JavaScript","url":"https://developer.mozilla.org/en-US/docs/Learn","type":"Documentation","level":"Beginner–Intermediate"},
+      {"title":"JavaScript.info — The Modern JavaScript Tutorial","url":"https://javascript.info","type":"Interactive Tutorial","level":"Beginner–Intermediate"},
+      {"title":"React Official Tutorial (react.dev)","url":"https://react.dev/learn","type":"Documentation & Tutorial","level":"Intermediate"}
+    ],
+    "tools": ["VS Code","Git & GitHub","Chrome DevTools","Figma (free tier)","Node.js & npm","Postman (API testing)"]
+  },
+  "Backend Developer": {
+    "free_resources": [
+      {"title":"freeCodeCamp — Back End Development and APIs","url":"https://www.freecodecamp.org/learn/back-end-development-and-apis/","type":"Interactive Course","level":"Beginner"},
+      {"title":"Flask Official Documentation and Tutorial","url":"https://flask.palletsprojects.com/en/latest/tutorial/","type":"Documentation","level":"Beginner"},
+      {"title":"Django Girls Tutorial","url":"https://tutorial.djangogirls.org/en/","type":"Tutorial","level":"Beginner"},
+      {"title":"PostgreSQL Tutorial","url":"https://www.postgresqltutorial.com","type":"Tutorial","level":"Beginner–Intermediate"},
+      {"title":"REST API Design Best Practices — FreeCodeCamp","url":"https://www.freecodecamp.org/news/rest-api-best-practices-rest-endpoint-design-examples/","type":"Article","level":"Intermediate"}
+    ],
+    "tools": ["Python (Flask / Django) or Node.js (Express)","PostgreSQL / MongoDB","Docker","Postman","Git & GitHub","VS Code"]
+  },
+  "Full Stack Developer": {
+    "free_resources": [
+      {"title":"The Odin Project — Full Stack JavaScript","url":"https://www.theodinproject.com/paths/full-stack-javascript","type":"Curriculum","level":"Beginner"},
+      {"title":"freeCodeCamp — Full Stack Development","url":"https://www.freecodecamp.org/learn","type":"Interactive Course","level":"Beginner"},
+      {"title":"React Official Docs","url":"https://react.dev/learn","type":"Documentation","level":"Intermediate"},
+      {"title":"Node.js Official Documentation","url":"https://nodejs.org/en/docs","type":"Documentation","level":"Intermediate"},
+      {"title":"MongoDB University (Free)","url":"https://learn.mongodb.com","type":"Course","level":"Beginner"}
+    ],
+    "tools": ["VS Code","Git & GitHub","Node.js + npm","React","MongoDB / PostgreSQL","Docker","Vercel / Netlify (deployment)"]
+  },
+  "DevOps Engineer": {
+    "free_resources": [
+      {"title":"Linux Journey — Free Linux Fundamentals","url":"https://linuxjourney.com","type":"Interactive Tutorial","level":"Beginner"},
+      {"title":"Docker — Getting Started Guide","url":"https://docs.docker.com/get-started/","type":"Documentation","level":"Beginner"},
+      {"title":"GitHub Actions Official Documentation","url":"https://docs.github.com/en/actions","type":"Documentation","level":"Beginner–Intermediate"},
+      {"title":"Kubernetes Official Interactive Tutorial","url":"https://kubernetes.io/docs/tutorials/kubernetes-basics/","type":"Interactive Tutorial","level":"Intermediate"},
+      {"title":"HashiCorp Learn — Terraform Tutorials","url":"https://developer.hashicorp.com/terraform/tutorials","type":"Tutorial","level":"Beginner–Intermediate"}
+    ],
+    "tools": ["Linux / WSL","Docker & Docker Compose","GitHub Actions","Terraform","Kubernetes (minikube)","Prometheus + Grafana","AWS / GCP (free tier)"]
+  },
+  "Cloud Engineer": {
+    "free_resources": [
+      {"title":"AWS Cloud Practitioner Essentials (Free on AWS)","url":"https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/","type":"Course","level":"Beginner"},
+      {"title":"Google Cloud Skills Boost (Free credits available)","url":"https://www.cloudskillsboost.google","type":"Hands-on Labs","level":"Beginner"},
+      {"title":"HashiCorp Learn — Terraform Get Started","url":"https://developer.hashicorp.com/terraform/tutorials","type":"Tutorial","level":"Beginner"},
+      {"title":"AWS Well-Architected Framework","url":"https://aws.amazon.com/architecture/well-architected/","type":"Reference","level":"Intermediate"},
+      {"title":"A Cloud Guru — Free Tier (limited courses)","url":"https://acloudguru.com","type":"Course","level":"Beginner"}
+    ],
+    "tools": ["AWS CLI / Azure CLI / GCP CLI","Terraform","Linux / Bash","Docker","VS Code","AWS / GCP / Azure (free tier account)"]
+  },
+  "Cybersecurity Analyst": {
+    "free_resources": [
+      {"title":"TryHackMe — Free Cybersecurity Learning Platform","url":"https://tryhackme.com","type":"Interactive Platform","level":"Beginner"},
+      {"title":"HackTheBox Academy — Free Tier","url":"https://academy.hackthebox.com","type":"Interactive Platform","level":"Beginner–Intermediate"},
+      {"title":"Cybrary — Free Security Courses","url":"https://www.cybrary.it","type":"Course","level":"Beginner"},
+      {"title":"OWASP Top 10 — Free Reference","url":"https://owasp.org/www-project-top-ten/","type":"Reference","level":"Beginner"},
+      {"title":"CompTIA Security+ Study Resources (Professor Messer — Free)","url":"https://www.professormesser.com/security-plus/sy0-701/sy0-701-video/sy0-701-comptia-security-plus-course/","type":"Video Course","level":"Beginner–Intermediate"}
+    ],
+    "tools": ["Kali Linux / Parrot OS","Wireshark","Nmap","Burp Suite (Community Edition)","Metasploit (Kali built-in)","Splunk Free Trial","VirtualBox / VMware"]
+  },
+  "Product Manager": {
+    "free_resources": [
+      {"title":"Product School — Free PM Resources","url":"https://productschool.com/free-product-management-resources/","type":"Articles & Guides","level":"Beginner"},
+      {"title":"Lenny's Newsletter — Product Management","url":"https://www.lennysnewsletter.com","type":"Newsletter","level":"Intermediate"},
+      {"title":"Google Analytics Academy (Free)","url":"https://analytics.google.com/analytics/academy/","type":"Course","level":"Beginner"},
+      {"title":"Figma — Getting Started (Free)","url":"https://www.figma.com/resources/learn-design/","type":"Tutorial","level":"Beginner"},
+      {"title":"Reforge Blog — Product Articles","url":"https://www.reforge.com/blog","type":"Articles","level":"Intermediate"}
+    ],
+    "tools": ["Figma (free tier)","Miro (free tier)","Notion","JIRA (free tier)","Google Analytics","Amplitude (free tier)","Excel / Google Sheets"]
+  },
+  "QA / Test Engineer": {
+    "free_resources": [
+      {"title":"Software Testing Help — Free QA Tutorials","url":"https://www.softwaretestinghelp.com","type":"Tutorial","level":"Beginner"},
+      {"title":"Selenium Official Documentation","url":"https://www.selenium.dev/documentation/","type":"Documentation","level":"Beginner–Intermediate"},
+      {"title":"Postman Learning Center (Free)","url":"https://learning.postman.com","type":"Tutorial","level":"Beginner"},
+      {"title":"Ministry of Testing — Free Resources","url":"https://www.ministryoftesting.com/free","type":"Articles & Community","level":"Beginner"},
+      {"title":"Playwright Official Docs","url":"https://playwright.dev/docs/intro","type":"Documentation","level":"Intermediate"}
+    ],
+    "tools": ["Selenium WebDriver","Playwright","Postman","JIRA (free tier)","pytest / JUnit","GitHub Actions (for CI)","VS Code"]
+  }
+}

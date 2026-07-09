@@ -1,0 +1,74 @@
+{
+  "Data Analyst": {
+    "mini_projects": [
+      {"title":"Sales Performance Dashboard","description":"Download a public retail sales dataset from Kaggle. Clean using pandas, then build an interactive dashboard in Power BI or Tableau showing monthly revenue, top products, and regional performance.","skills_practiced":["data cleaning","pandas","SQL","data visualization","storytelling"],"difficulty":"Beginner","estimated_hours":10,"dataset_hint":"Superstore Sales dataset on Kaggle"},
+      {"title":"World Happiness EDA","description":"Use pandas, matplotlib, and seaborn to explore the World Happiness Report dataset. Identify correlations between GDP, social support, and happiness scores. Present findings in a Jupyter Notebook.","skills_practiced":["EDA","pandas","matplotlib","seaborn","statistics","Jupyter"],"difficulty":"Beginner","estimated_hours":8,"dataset_hint":"World Happiness Report on Kaggle"}
+    ]
+  },
+  "Data Scientist": {
+    "mini_projects": [
+      {"title":"Customer Churn Prediction","description":"Build a classification model to predict whether a customer will churn. Use the Telco Customer Churn dataset, engineer features, train Random Forest and XGBoost models, and compare evaluation metrics.","skills_practiced":["classification","feature engineering","scikit-learn","XGBoost","model evaluation"],"difficulty":"Beginner–Intermediate","estimated_hours":12,"dataset_hint":"Telco Customer Churn on Kaggle"},
+      {"title":"Movie Recommendation System","description":"Build a collaborative filtering recommendation system using the MovieLens dataset. Implement user-based and item-based filtering, evaluate with RMSE, and wrap results in a simple Streamlit app.","skills_practiced":["collaborative filtering","pandas","cosine similarity","Streamlit","evaluation"],"difficulty":"Intermediate","estimated_hours":14,"dataset_hint":"MovieLens 100K dataset on Kaggle"}
+    ]
+  },
+  "AI/ML Engineer": {
+    "mini_projects": [
+      {"title":"House Price Prediction Model","description":"Use the Ames Housing dataset to build a regression model. Apply feature engineering, train Linear Regression and Random Forest, compare RMSE and R² scores, and document in a Jupyter Notebook.","skills_practiced":["Python","pandas","scikit-learn","feature engineering","model evaluation","regression"],"difficulty":"Beginner","estimated_hours":12,"dataset_hint":"Ames Housing dataset on Kaggle"},
+      {"title":"SMS Spam Classifier","description":"Build a text classification model to detect spam messages. Use the SMS Spam Collection dataset, preprocess text with TF-IDF, and train a Naive Bayes or Logistic Regression classifier.","skills_practiced":["NLP","scikit-learn","TF-IDF","text preprocessing","classification","model evaluation"],"difficulty":"Beginner–Intermediate","estimated_hours":10,"dataset_hint":"SMS Spam Collection on Kaggle"}
+    ]
+  },
+  "Business Analyst": {
+    "mini_projects": [
+      {"title":"Business Process Improvement Report","description":"Choose a real-world process (e.g. university course registration). Map the current process in a swimlane diagram, identify pain points, and propose an improved process with a recommendation report.","skills_practiced":["process mapping","gap analysis","documentation","diagramming","stakeholder thinking"],"difficulty":"Beginner","estimated_hours":8,"dataset_hint":"No dataset needed — based on observation and research"},
+      {"title":"E-Commerce Requirements Specification","description":"Write a BRD for a simple e-commerce feature (e.g. a product review system). Include stakeholder analysis, functional and non-functional requirements, use case diagrams, and a 5-slide summary deck.","skills_practiced":["requirements gathering","use case writing","stakeholder analysis","documentation","presentation"],"difficulty":"Beginner","estimated_hours":10,"dataset_hint":"No dataset needed — use a fictional company scenario"}
+    ]
+  },
+  "Frontend Developer": {
+    "mini_projects": [
+      {"title":"Personal Portfolio Website","description":"Build a responsive multi-section portfolio using HTML, CSS, and JavaScript. Include About, Skills, Projects, and Contact sections. Make it mobile-friendly with Flexbox/Grid. Host on GitHub Pages.","skills_practiced":["HTML","CSS","JavaScript","responsive design","Git","GitHub Pages"],"difficulty":"Beginner","estimated_hours":12,"dataset_hint":"No dataset needed — use your own info"},
+      {"title":"Weather App with Public API","description":"Create a weather app using HTML, CSS, and JavaScript that fetches live weather data from OpenWeatherMap. Display temperature, humidity, and a weather icon for any city, with error handling.","skills_practiced":["JavaScript","fetch API","JSON","DOM manipulation","CSS","API integration"],"difficulty":"Beginner–Intermediate","estimated_hours":10,"dataset_hint":"OpenWeatherMap free API key required"}
+    ]
+  },
+  "Backend Developer": {
+    "mini_projects": [
+      {"title":"RESTful Task Manager API","description":"Build a REST API for a task manager using Flask or Express. Implement CRUD operations for tasks (create, read, update, delete), user authentication with JWT, and connect to a PostgreSQL or SQLite database.","skills_practiced":["REST API","Flask or Express","JWT auth","SQL database","CRUD","Postman"],"difficulty":"Beginner–Intermediate","estimated_hours":14,"dataset_hint":"No dataset — build from scratch"},
+      {"title":"URL Shortener Service","description":"Build a URL shortening service similar to bit.ly. Store original and short URLs in a database, implement redirect logic, track click counts, and deploy the API to a free cloud service.","skills_practiced":["API design","database","redirect logic","deployment","Python or Node"],"difficulty":"Intermediate","estimated_hours":10,"dataset_hint":"No dataset — design from scratch"}
+    ]
+  },
+  "Full Stack Developer": {
+    "mini_projects": [
+      {"title":"Full-Stack Notes App","description":"Build a notes application with React frontend and Flask or Express backend. Users can create, edit, delete, and search notes. Use a SQL/NoSQL database, add JWT authentication, and deploy the full app.","skills_practiced":["React","REST API","database","JWT","deployment","full-stack"],"difficulty":"Beginner–Intermediate","estimated_hours":18,"dataset_hint":"No dataset — build from scratch"},
+      {"title":"Job Board Web App","description":"Build a job board where companies can post jobs and candidates can search/filter them. Include a React UI, a backend API, a database, and deploy using Vercel (frontend) + Railway (backend).","skills_practiced":["React","Node or Flask","SQL","CRUD","authentication","deployment"],"difficulty":"Intermediate","estimated_hours":20,"dataset_hint":"No dataset — or seed with public job listings"}
+    ]
+  },
+  "DevOps Engineer": {
+    "mini_projects": [
+      {"title":"CI/CD Pipeline for a Sample App","description":"Set up a full CI/CD pipeline for a simple web app using GitHub Actions. Include lint, test, Docker build, and deployment stages. Deploy to a free cloud host and show the pipeline passing on each commit.","skills_practiced":["GitHub Actions","Docker","CI/CD","bash scripting","cloud deployment"],"difficulty":"Beginner–Intermediate","estimated_hours":12,"dataset_hint":"Use any public sample app on GitHub"},
+      {"title":"Infrastructure as Code with Terraform","description":"Use Terraform to provision a simple web server on AWS or GCP (free tier). Define VPC, security groups, EC2/VM instance, and output the public IP. Manage state and use modules.","skills_practiced":["Terraform","AWS or GCP","IaC","Linux","cloud networking"],"difficulty":"Intermediate","estimated_hours":14,"dataset_hint":"No dataset — provision a sample app server"}
+    ]
+  },
+  "Cloud Engineer": {
+    "mini_projects": [
+      {"title":"3-Tier App on AWS Free Tier","description":"Deploy a 3-tier web application (frontend, backend API, database) on AWS using EC2, RDS, and S3. Configure VPC, security groups, and load balancer. Document the architecture with a diagram.","skills_practiced":["AWS","EC2","RDS","VPC","S3","cloud architecture","networking"],"difficulty":"Intermediate","estimated_hours":16,"dataset_hint":"Use any sample web app from GitHub"},
+      {"title":"Serverless Image Processor","description":"Build a serverless pipeline on AWS Lambda that triggers when an image is uploaded to S3, resizes it, and saves the thumbnail to another S3 bucket. Use IaC (Terraform or SAM) to deploy everything.","skills_practiced":["AWS Lambda","S3","serverless","Terraform or SAM","Python","event-driven architecture"],"difficulty":"Intermediate","estimated_hours":12,"dataset_hint":"Upload sample images to trigger the pipeline"}
+    ]
+  },
+  "Cybersecurity Analyst": {
+    "mini_projects": [
+      {"title":"Home Security Lab Setup","description":"Set up a virtual security lab using VirtualBox with Kali Linux and a vulnerable target (e.g. Metasploitable or DVWA). Perform reconnaissance, vulnerability scanning with Nmap, and a basic exploit. Document findings in a report.","skills_practiced":["Kali Linux","Nmap","Metasploit","vulnerability scanning","report writing"],"difficulty":"Beginner","estimated_hours":10,"dataset_hint":"Download Metasploitable2 or DVWA from SourceForge"},
+      {"title":"Web App Penetration Test Report","description":"Perform a penetration test on DVWA (Damn Vulnerable Web Application) covering OWASP Top 10 vulnerabilities — SQL injection, XSS, CSRF. Document findings, severity ratings, and remediation steps in a professional report.","skills_practiced":["web app security","Burp Suite","OWASP","SQL injection","XSS","report writing"],"difficulty":"Beginner–Intermediate","estimated_hours":12,"dataset_hint":"DVWA — set up locally with Docker"}
+    ]
+  },
+  "Product Manager": {
+    "mini_projects": [
+      {"title":"Product Requirements Document (PRD)","description":"Write a full PRD for a new mobile app feature (e.g. a study planner within an educational app). Include problem statement, user stories, success metrics, wireframes, and technical requirements.","skills_practiced":["PRD writing","user stories","requirements","wireframing","metrics definition"],"difficulty":"Beginner","estimated_hours":10,"dataset_hint":"No dataset — use a fictional product"},
+      {"title":"Product Case Study Presentation","description":"Choose a well-known app (Spotify, Duolingo, etc.), analyze its product strategy, identify a pain point, propose a new feature, and present a go-to-market strategy in a 10-slide deck.","skills_practiced":["product thinking","market analysis","feature design","go-to-market","presentation"],"difficulty":"Beginner–Intermediate","estimated_hours":10,"dataset_hint":"No dataset — research from public sources"}
+    ]
+  },
+  "QA / Test Engineer": {
+    "mini_projects": [
+      {"title":"Automated Test Suite for a Web App","description":"Write an automated UI test suite for a public web app (e.g. the-internet.herokuapp.com) using Selenium with Python. Cover login, form submission, and navigation tests using the Page Object Model pattern.","skills_practiced":["Selenium","Python","pytest","Page Object Model","test automation","locators"],"difficulty":"Beginner–Intermediate","estimated_hours":12,"dataset_hint":"Use the-internet.herokuapp.com as the test target"},
+      {"title":"API Testing Project with Postman","description":"Create a full API test collection in Postman for a public REST API (e.g. Reqres.in or JSONPlaceholder). Write tests for all CRUD endpoints, add environment variables, and export the collection as a portfolio artifact.","skills_practiced":["API testing","Postman","REST API","test scripts","environment management"],"difficulty":"Beginner","estimated_hours":8,"dataset_hint":"Use Reqres.in or JSONPlaceholder (free public APIs)"}
+    ]
+  }
+}

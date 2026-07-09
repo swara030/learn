@@ -1,0 +1,994 @@
+{
+  "sara::Web Developer::30": {
+    "name": "sara",
+    "role": "Web Developer",
+    "duration": 30,
+    "initial_readiness": 14,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: HTML fundamentals",
+            "done": true
+          },
+          {
+            "topic": "Catch-up: CSS fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: JavaScript fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Git fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: REST APIs fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Node.js or Python (backend) fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "HTML5 fundamentals — semantic elements, forms, tables, links",
+            "done": false
+          },
+          {
+            "topic": "CSS3 basics — selectors, box model, typography, colors",
+            "done": false
+          },
+          {
+            "topic": "CSS layout — Flexbox and Grid",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Responsive design — media queries, mobile-first approach",
+            "done": false
+          },
+          {
+            "topic": "Git basics — init, add, commit, push, pull, branching",
+            "done": false
+          },
+          {
+            "topic": "JavaScript fundamentals — variables, data types, operators, conditionals, loops",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "JavaScript functions — declaration, arrow functions, scope",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "HTML": "Not Started",
+      "CSS": "Not Started",
+      "JavaScript": "Not Started",
+      "Git": "Not Started",
+      "REST APIs": "Not Started",
+      "Node.js or Python (backend)": "Not Started"
+    }
+  },
+  "sara::Data Analyst::30": {
+    "name": "sara",
+    "role": "Data Analyst",
+    "duration": 30,
+    "initial_readiness": 0,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: SQL fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Excel fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Python fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Data Visualization fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Statistics fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Power BI or Tableau fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Introduction to data analysis — what analysts do and where they work",
+            "done": false
+          },
+          {
+            "topic": "Excel fundamentals — formulas, pivot tables, VLOOKUP, conditional formatting",
+            "done": false
+          },
+          {
+            "topic": "Introduction to SQL — SELECT, WHERE, ORDER BY, GROUP BY, JOIN",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Basic statistics — mean, median, mode, standard deviation, distributions",
+            "done": false
+          },
+          {
+            "topic": "Python basics — variables, data types, loops, functions",
+            "done": false
+          },
+          {
+            "topic": "Introduction to pandas — DataFrames, reading CSV files, basic operations",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Data cleaning concepts — handling missing values and duplicates",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "SQL": "Not Started",
+      "Excel": "Not Started",
+      "Python": "Not Started",
+      "Data Visualization": "Not Started",
+      "Statistics": "Not Started",
+      "Power BI or Tableau": "Not Started"
+    }
+  },
+  "seaaa::Data Analyst::60": {
+    "name": "seaaa",
+    "role": "Data Analyst",
+    "duration": 60,
+    "initial_readiness": 17,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: SQL fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Python fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Data Visualization fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Statistics fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Catch-up: Power BI or Tableau fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Intermediate SQL — subqueries, CTEs, window functions",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Advanced pandas — merging, groupby, applying functions, time series",
+            "done": false
+          },
+          {
+            "topic": "Data visualization with matplotlib and seaborn",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Exploratory Data Analysis (EDA) on a real dataset",
+            "done": false
+          },
+          {
+            "topic": "Introduction to Power BI or Tableau — connect data, build charts",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "label": "Week 6",
+        "tasks": [
+          {
+            "topic": "Descriptive vs inferential statistics",
+            "done": false
+          },
+          {
+            "topic": "First mini project — complete EDA project and share on GitHub",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "SQL": "Not Started",
+      "Python": "Not Started",
+      "Data Visualization": "Not Started",
+      "Statistics": "Not Started",
+      "Power BI or Tableau": "Not Started"
+    }
+  },
+  "priya::Data Analyst::60": {
+    "name": "priya",
+    "role": "Data Analyst",
+    "duration": 60,
+    "initial_readiness": 0,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: SQL fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Excel fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Python fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Data Visualization fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Catch-up: Statistics fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Power BI or Tableau fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Intermediate SQL — subqueries, CTEs, window functions",
+            "done": false
+          },
+          {
+            "topic": "Advanced pandas — merging, groupby, applying functions, time series",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Data visualization with matplotlib and seaborn",
+            "done": false
+          },
+          {
+            "topic": "Exploratory Data Analysis (EDA) on a real dataset",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "label": "Week 6",
+        "tasks": [
+          {
+            "topic": "Introduction to Power BI or Tableau — connect data, build charts",
+            "done": false
+          },
+          {
+            "topic": "Descriptive vs inferential statistics",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 7,
+        "label": "Week 7",
+        "tasks": [
+          {
+            "topic": "First mini project — complete EDA project and share on GitHub",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "SQL": "Not Started",
+      "Excel": "Not Started",
+      "Python": "Not Started",
+      "Data Visualization": "Not Started",
+      "Statistics": "Not Started",
+      "Power BI or Tableau": "Not Started"
+    }
+  },
+  "full stack developer::Full Stack Developer::60": {
+    "name": "Full Stack Developer",
+    "role": "Full Stack Developer",
+    "duration": 60,
+    "initial_readiness": 62,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: React or Vue fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Git fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: REST APIs fundamentals",
+            "done": false
+          },
+          {
+            "topic": "React fundamentals — components, hooks, routing",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Building a REST API (Express or Flask)",
+            "done": false
+          },
+          {
+            "topic": "Connecting frontend to backend — fetch, axios",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "SQL / NoSQL database integration",
+            "done": false
+          },
+          {
+            "topic": "User authentication — JWT + React",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Environment variables and configuration",
+            "done": false
+          },
+          {
+            "topic": "First full-stack project — task manager or blog",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "React or Vue": "Not Started",
+      "Git": "Not Started",
+      "REST APIs": "Not Started"
+    }
+  },
+  "s::Data Analyst::60": {
+    "name": "s",
+    "role": "Data Analyst",
+    "duration": 60,
+    "initial_readiness": 33,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: Python fundamentals",
+            "done": true
+          },
+          {
+            "topic": "Catch-up: Data Visualization fundamentals",
+            "done": true
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Statistics fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Power BI or Tableau fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Intermediate SQL — subqueries, CTEs, window functions",
+            "done": false
+          },
+          {
+            "topic": "Advanced pandas — merging, groupby, applying functions, time series",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Data visualization with matplotlib and seaborn",
+            "done": false
+          },
+          {
+            "topic": "Exploratory Data Analysis (EDA) on a real dataset",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Introduction to Power BI or Tableau — connect data, build charts",
+            "done": false
+          },
+          {
+            "topic": "Descriptive vs inferential statistics",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "label": "Week 6",
+        "tasks": [
+          {
+            "topic": "First mini project — complete EDA project and share on GitHub",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "Python": "Not Started",
+      "Data Visualization": "Not Started",
+      "Statistics": "Not Started",
+      "Power BI or Tableau": "Not Started"
+    }
+  },
+  "a::Web Developer::60": {
+    "name": "a",
+    "role": "Web Developer",
+    "duration": 60,
+    "initial_readiness": 43,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: CSS fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Git fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: REST APIs fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Node.js or Python (backend) fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "DOM manipulation — querySelector, events, dynamic content",
+            "done": false
+          },
+          {
+            "topic": "JavaScript ES6+ — destructuring, spread, template literals, modules",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Fetch API and working with JSON data",
+            "done": false
+          },
+          {
+            "topic": "Introduction to React — components, JSX, props, state",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "React hooks — useState, useEffect",
+            "done": false
+          },
+          {
+            "topic": "Version control workflow — branching, merging, pull requests on GitHub",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "label": "Week 6",
+        "tasks": [
+          {
+            "topic": "First mini project — Personal portfolio website hosted on GitHub Pages",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "CSS": "Not Started",
+      "Git": "Not Started",
+      "REST APIs": "Not Started",
+      "Node.js or Python (backend)": "Not Started"
+    }
+  },
+  "learner::Data Scientist::30": {
+    "name": "Learner",
+    "role": "Data Scientist",
+    "duration": 30,
+    "initial_readiness": 0,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: Python fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Statistics & Probability fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Machine Learning fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: SQL fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Data Wrangling fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Model Deployment fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Python for data science — NumPy, pandas, matplotlib",
+            "done": false
+          },
+          {
+            "topic": "Statistics review — distributions, hypothesis testing, p-values",
+            "done": false
+          },
+          {
+            "topic": "Intro to machine learning concepts and terminology",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Data cleaning and exploratory data analysis",
+            "done": false
+          },
+          {
+            "topic": "scikit-learn basics — train/test split, preprocessing",
+            "done": false
+          },
+          {
+            "topic": "Linear Regression — theory, implementation, evaluation",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Logistic Regression and binary classification basics",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "Python": "Not Started",
+      "Statistics & Probability": "Not Started",
+      "Machine Learning": "Not Started",
+      "SQL": "Not Started",
+      "Data Wrangling": "Not Started",
+      "Model Deployment": "Not Started"
+    }
+  },
+  "learner::Data Analyst::60": {
+    "name": "Learner",
+    "role": "Data Analyst",
+    "duration": 60,
+    "initial_readiness": 33,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: Excel fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Data Visualization fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Statistics fundamentals",
+            "done": false
+          },
+          {
+            "topic": "Catch-up: Power BI or Tableau fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Intermediate SQL — subqueries, CTEs, window functions",
+            "done": false
+          },
+          {
+            "topic": "Advanced pandas — merging, groupby, time series",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Data visualization with matplotlib and seaborn",
+            "done": false
+          },
+          {
+            "topic": "Exploratory Data Analysis (EDA) on a real dataset",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Introduction to Power BI or Tableau",
+            "done": false
+          },
+          {
+            "topic": "Descriptive vs inferential statistics",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "label": "Week 6",
+        "tasks": [
+          {
+            "topic": "First mini project — EDA project on GitHub",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "Excel": "Not Started",
+      "Data Visualization": "Not Started",
+      "Statistics": "Not Started",
+      "Power BI or Tableau": "Not Started"
+    }
+  },
+  "learner::Full Stack Developer::90": {
+    "name": "Learner",
+    "role": "Full Stack Developer",
+    "duration": 90,
+    "initial_readiness": 50,
+    "weeks": [
+      {
+        "week": 1,
+        "label": "Week 1",
+        "tasks": [
+          {
+            "topic": "Catch-up: CSS fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "label": "Week 2",
+        "tasks": [
+          {
+            "topic": "Catch-up: Node.js or Python fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "label": "Week 3",
+        "tasks": [
+          {
+            "topic": "Catch-up: Git fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "label": "Week 4",
+        "tasks": [
+          {
+            "topic": "Catch-up: REST APIs fundamentals",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 5,
+        "label": "Week 5",
+        "tasks": [
+          {
+            "topic": "Docker basics and containerization",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 6,
+        "label": "Week 6",
+        "tasks": [
+          {
+            "topic": "Cloud deployment — Vercel (frontend) + Railway (backend)",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 7,
+        "label": "Week 7",
+        "tasks": [
+          {
+            "topic": "Form validation and error handling (full stack)",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 8,
+        "label": "Week 8",
+        "tasks": [
+          {
+            "topic": "Introduction to CI/CD pipelines",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 9,
+        "label": "Week 9",
+        "tasks": [
+          {
+            "topic": "Database migrations and production practices",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 10,
+        "label": "Week 10",
+        "tasks": [
+          {
+            "topic": "Second project — full-stack e-commerce or social app",
+            "done": false
+          }
+        ]
+      },
+      {
+        "week": 11,
+        "label": "Week 11",
+        "tasks": [
+          {
+            "topic": "Portfolio, GitHub profile, and LinkedIn prep",
+            "done": false
+          }
+        ]
+      }
+    ],
+    "skill_status": {
+      "CSS": "Not Started",
+      "Node.js or Python": "Not Started",
+      "Git": "Not Started",
+      "REST APIs": "Not Started"
+    }
+  }
+}

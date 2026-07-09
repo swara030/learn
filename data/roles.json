@@ -1,0 +1,98 @@
+{
+  "Data Analyst": {
+    "category": "Data & Analytics",
+    "description": "A Data Analyst collects, cleans, and interprets data sets to help organizations make informed decisions. They build dashboards, write SQL queries, and communicate insights through visualizations.",
+    "interests": ["working with numbers and statistics","finding patterns in data","building charts and dashboards","solving business problems with data","spreadsheets and databases"],
+    "required_skills": ["SQL","Excel","Python","Data Visualization","Statistics","Power BI or Tableau"],
+    "core_skills": ["data cleaning","exploratory data analysis","reporting","basic statistics","dashboard creation"],
+    "goal_keywords": ["data","analysis","analytics","dashboard","visualization","insights","reports","SQL","Excel","statistics"]
+  },
+  "Data Scientist": {
+    "category": "Data & Analytics",
+    "description": "A Data Scientist uses statistical methods, machine learning, and programming to extract insights from complex data. They build predictive models and communicate findings to drive strategic decisions.",
+    "interests": ["statistics and probability","machine learning","data storytelling","research and experimentation","programming with data"],
+    "required_skills": ["Python","Statistics & Probability","Machine Learning","SQL","Data Wrangling","Model Deployment"],
+    "core_skills": ["feature engineering","model evaluation","hypothesis testing","data pipelines","A/B testing"],
+    "goal_keywords": ["data science","scientist","machine learning","prediction","model","statistics","python","research","kaggle"]
+  },
+  "AI/ML Engineer": {
+    "category": "Data & Analytics",
+    "description": "An AI/ML Engineer builds intelligent systems that learn from data. They design machine learning models, train neural networks, and deploy AI solutions to solve real-world problems.",
+    "interests": ["artificial intelligence","making computers learn and predict","mathematics and algorithms","natural language processing","research and experimentation"],
+    "required_skills": ["Python","Mathematics (Linear Algebra, Calculus, Statistics)","scikit-learn","TensorFlow or PyTorch","Data Preprocessing","Model Evaluation"],
+    "core_skills": ["supervised and unsupervised learning","feature engineering","model training","deep learning","data pipelines"],
+    "goal_keywords": ["AI","machine learning","ML","deep learning","neural network","model","TensorFlow","PyTorch","NLP","artificial intelligence"]
+  },
+  "Business Analyst": {
+    "category": "Product & Business",
+    "description": "A Business Analyst bridges the gap between business needs and technical solutions. They gather requirements, analyze processes, and recommend improvements to help organizations achieve their goals.",
+    "interests": ["understanding how businesses work","improving processes","communicating between teams","working with stakeholders","data-driven decision making"],
+    "required_skills": ["Business Process Modeling","Requirements Gathering","SQL (basic)","Excel","Data Analysis","Communication & Presentation","JIRA or Confluence"],
+    "core_skills": ["stakeholder analysis","use case writing","process flow diagrams","gap analysis","reporting and documentation"],
+    "goal_keywords": ["business","analysis","process","requirements","stakeholder","strategy","workflow","Excel","documentation","project management"]
+  },
+  "Frontend Developer": {
+    "category": "Software & Development",
+    "description": "A Frontend Developer builds the visual and interactive parts of websites and web applications. They turn designs into responsive, accessible, and performant user interfaces using HTML, CSS, and JavaScript.",
+    "interests": ["building beautiful user interfaces","design and user experience","coding interactive features","CSS and visual design","modern JavaScript frameworks"],
+    "required_skills": ["HTML","CSS","JavaScript","React or Vue","Responsive Design","Git","REST APIs"],
+    "core_skills": ["component design","state management","DOM manipulation","CSS layouts","accessibility"],
+    "goal_keywords": ["frontend","front-end","UI","React","JavaScript","HTML","CSS","web","interface","design","Vue","Angular"]
+  },
+  "Backend Developer": {
+    "category": "Software & Development",
+    "description": "A Backend Developer builds server-side logic, databases, and APIs that power applications. They focus on performance, security, and scalability of systems that run behind the scenes.",
+    "interests": ["server-side programming","databases and data modeling","building APIs","system design","security and performance"],
+    "required_skills": ["Python or Node.js","REST API Design","SQL / NoSQL Databases","Authentication & Security","Git","Docker basics"],
+    "core_skills": ["API development","database design","server architecture","authentication","testing"],
+    "goal_keywords": ["backend","back-end","server","API","database","Node","Python","Django","Flask","Express","REST","SQL"]
+  },
+  "Full Stack Developer": {
+    "category": "Software & Development",
+    "description": "A Full Stack Developer works across both the frontend and backend of applications. They can build complete features end-to-end and are valued for their versatility across the entire technology stack.",
+    "interests": ["building complete web applications","both UI and server-side logic","learning broad technology stacks","shipping products independently","problem solving across the stack"],
+    "required_skills": ["HTML","CSS","JavaScript","React or Vue","Node.js or Python","SQL / NoSQL Databases","Git","REST APIs"],
+    "core_skills": ["full-stack architecture","API integration","frontend+backend coordination","deployment","version control"],
+    "goal_keywords": ["fullstack","full stack","full-stack","web developer","MERN","MEAN","React","Node","Python","Django","complete app"]
+  },
+  "DevOps Engineer": {
+    "category": "Cloud & Infrastructure",
+    "description": "A DevOps Engineer automates and streamlines software delivery, infrastructure management, and monitoring. They bridge development and operations to enable faster and more reliable deployments.",
+    "interests": ["automation and scripting","cloud infrastructure","CI/CD pipelines","system reliability","containerization and Kubernetes"],
+    "required_skills": ["Linux & Shell Scripting","Docker","CI/CD (GitHub Actions or Jenkins)","Cloud Platform (AWS / GCP / Azure)","Python or Bash","Kubernetes basics"],
+    "core_skills": ["infrastructure as code","pipeline automation","container orchestration","monitoring","incident response"],
+    "goal_keywords": ["DevOps","DevSecOps","CI/CD","pipeline","Docker","Kubernetes","cloud","infrastructure","automation","deployment","Linux"]
+  },
+  "Cloud Engineer": {
+    "category": "Cloud & Infrastructure",
+    "description": "A Cloud Engineer designs, implements, and manages cloud-based infrastructure and services. They help organizations migrate to and optimize workloads on cloud platforms like AWS, Azure, or GCP.",
+    "interests": ["cloud computing and services","distributed systems","networking and storage","cost optimization","infrastructure security"],
+    "required_skills": ["AWS or Azure or GCP","Networking basics (VPC, DNS, Load Balancing)","Infrastructure as Code (Terraform)","Linux","Security & IAM","Monitoring & Logging"],
+    "core_skills": ["cloud architecture","IaC","cost management","high availability","cloud security"],
+    "goal_keywords": ["cloud","AWS","Azure","GCP","infrastructure","Terraform","cloud engineer","serverless","S3","EC2","cloud computing"]
+  },
+  "Cybersecurity Analyst": {
+    "category": "Cloud & Infrastructure",
+    "description": "A Cybersecurity Analyst protects organizations from digital threats. They monitor systems for vulnerabilities, respond to incidents, implement security controls, and ensure compliance with security standards.",
+    "interests": ["ethical hacking and penetration testing","network security","threat analysis","protecting data and systems","security compliance"],
+    "required_skills": ["Networking fundamentals","Linux","Security tools (Wireshark, Nmap)","Threat Analysis","SIEM tools","Python or Bash scripting"],
+    "core_skills": ["vulnerability assessment","incident response","security monitoring","risk analysis","security policy"],
+    "goal_keywords": ["cybersecurity","security analyst","ethical hacking","penetration testing","SOC","threat","vulnerability","SIEM","network security","CTF"]
+  },
+  "Product Manager": {
+    "category": "Product & Business",
+    "description": "A Product Manager defines the product vision and roadmap. They work with engineering, design, and business stakeholders to deliver products that solve real user problems and drive business growth.",
+    "interests": ["understanding user needs","product strategy and vision","working across engineering and design","market analysis","data-driven product decisions"],
+    "required_skills": ["Product Roadmapping","User Research","Data Analysis","Communication & Presentation","Agile / Scrum","Stakeholder Management"],
+    "core_skills": ["prioritization frameworks","user story writing","go-to-market strategy","OKR setting","cross-functional collaboration"],
+    "goal_keywords": ["product manager","PM","product owner","roadmap","strategy","agile","scrum","user research","product","launch","growth"]
+  },
+  "QA / Test Engineer": {
+    "category": "Software & Development",
+    "description": "A QA / Test Engineer ensures software quality through systematic testing. They design test plans, write automated tests, report bugs, and work closely with developers to ship reliable software.",
+    "interests": ["finding bugs and edge cases","test automation","quality assurance processes","attention to detail","building reliable software"],
+    "required_skills": ["Manual Testing","Test Automation (Selenium or Playwright)","API Testing (Postman)","Python or Java (basic)","Bug Tracking (JIRA)","Agile Testing Practices"],
+    "core_skills": ["test case design","regression testing","performance testing","CI/CD integration","quality metrics"],
+    "goal_keywords": ["QA","testing","quality assurance","automation","selenium","test engineer","bug","JIRA","Postman","manual testing"]
+  }
+}
